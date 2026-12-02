@@ -69,3 +69,7 @@ made-up test accounts, which only yum's own developers have; the `no-yum`, `limi
 cases run without it. Each session is a real, paid Claude Code run.
 
 The skill itself is `skills/ui-reference-design/`: `SKILL.md` and the reference files it reads when a job needs them.
+
+## License
+
+MIT. See [LICENSE](LICENSE).

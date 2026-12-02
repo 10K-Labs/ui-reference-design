@@ -25,11 +25,11 @@ and apps, each with notes on its layout, type, colour and motion. A yum account 
 Any agent (Claude Code, Cursor, Codex, Windsurf and more):
 
 ```
-npx skills add tylersyin/ui-reference-design
+npx skills add 10K-Labs/ui-reference-design
 ```
 
 Claude (claude.ai and Claude Desktop): download `ui-reference-design.zip` from the
-[latest release](https://github.com/tylersyin/ui-reference-design/releases/latest), then upload it under Customize,
+[latest release](https://github.com/10K-Labs/ui-reference-design/releases/latest), then upload it under Customize,
 Skills ("+", Create skill, Upload a skill). Skills need code execution turned on.
 
 ## Connect yum

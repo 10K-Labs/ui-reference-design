@@ -1,0 +1,10 @@
+{
+  "name": "ui-reference-design",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/",
+    "eval": "node evals/run.mjs",
+    "zip": "rm -f dist/ui-reference-design.zip && mkdir -p dist && cd skills && zip -qr ../dist/ui-reference-design.zip ui-reference-design -x '*.DS_Store'"
+  }
+}

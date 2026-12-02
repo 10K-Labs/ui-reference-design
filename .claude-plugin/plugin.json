@@ -1,0 +1,29 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "yum",
+  "version": "1.0.0",
+  "description": "Design UI from real, shipped references on yum.design: the ui-reference-design skill, with yum's MCP server connected.",
+  "author": {
+    "name": "10K Labs"
+  },
+  "homepage": "https://yum.design",
+  "repository": "https://github.com/10K-Labs/ui-reference-design",
+  "privacyPolicyUrl": "https://yum.design/privacy",
+  "license": "MIT",
+  "keywords": [
+    "design",
+    "ui",
+    "references",
+    "inspiration",
+    "mcp"
+  ],
+  "skills": [
+    "./skills/ui-reference-design"
+  ],
+  "mcpServers": {
+    "yum": {
+      "type": "http",
+      "url": "https://yum.design/mcp"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "yum",
+  "owner": { "name": "10K Labs" },
+  "metadata": { "description": "yum for Claude Code: design UI from real, shipped references." },
+  "plugins": [
+    {
+      "name": "yum",
+      "source": "./",
+      "description": "Design UI from real, shipped references on yum.design: the ui-reference-design skill, with yum's MCP server connected.",
+      "version": "1.0.0"
+    }
+  ]
+}

@@ -6,6 +6,17 @@ out what makes them good, and builds to that level, in your project's own stack.
 The references come from [yum](https://yum.design), a search engine for UI inspiration: screenshots of real websites
 and apps, each with notes on its layout, type, colour and motion. A yum account is free to start.
 
+## Without it, and with it
+
+| Without the skill | With the skill |
+| --- | --- |
+| ![Ledgerly landing page built without the skill: cream ruled paper, a serif headline with a red italic accent, a ledger card beside it](docs/images/without.jpg) | ![Ledgerly landing page built with the skill: a forest-green block with a huge condensed headline in white and lime over two buttons](docs/images/with.jpg) |
+
+Same model (Claude Fable 5.2), same request: "Design a landing page for Ledgerly, a bookkeeping app for freelance
+designers." Without the skill, the agent builds the tasteful default: cream paper, a serif headline, an italic accent.
+With it, the agent searched yum, opened three references, and worked out a look for this product and the people it is
+for.
+
 ## What it does
 
 - **Searches first.** A few well-planned searches on yum for the look you're after and the sections you need, then a
@@ -22,7 +33,16 @@ and apps, each with notes on its layout, type, colour and motion. A yum account 
 
 ## Install
 
-Any agent (Claude Code, Cursor, Codex, Windsurf and more):
+**Claude Code: the skill and yum in one step.** The `yum` plugin carries the skill and yum's MCP server:
+
+```
+/plugin install yum --marketplace 10K-Labs/ui-reference-design
+```
+
+On Claude Code before 2.1.275: `/plugin marketplace add 10K-Labs/ui-reference-design`, then `/plugin install yum@yum`.
+Then sign in: run `/mcp`, pick yum and choose Authenticate (or just ask for a design, and the agent starts the sign-in).
+
+**Any agent** (Claude Code, Cursor, Codex, Windsurf and more), the skill on its own:
 
 ```
 npx skills add 10K-Labs/ui-reference-design
@@ -69,6 +89,11 @@ made-up test accounts, which only yum's own developers have; the `no-yum`, `limi
 cases run without it. Each session is a real, paid Claude Code run.
 
 The skill itself is `skills/ui-reference-design/`: `SKILL.md` and the reference files it reads when a job needs them.
+
+## Privacy
+
+The skill sends yum its searches (plain-words descriptions of the look and the kind of product) and the ids of the
+screens it opens. It never sends your files. What yum keeps: [yum.design/privacy](https://yum.design/privacy).
 
 ## License
 
